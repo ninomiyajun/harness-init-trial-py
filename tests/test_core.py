@@ -36,6 +36,9 @@ class TopWordsTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             top_words("text", limit=0)
 
+    def test_empty_text_has_no_top_words(self):
+        self.assertEqual(top_words("", limit=3), [])
+
 
 if __name__ == "__main__":
     unittest.main()
