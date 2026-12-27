@@ -18,6 +18,7 @@ echo "b a b c b a" | PYTHONPATH=src python3 -m wordtally -n 2
 ```
 
 Each output line is the count and the word, separated by a tab.
+Upper and lower case count as the same word, and words with the same count are listed in alphabetical order.
 
 ## Tests
 
